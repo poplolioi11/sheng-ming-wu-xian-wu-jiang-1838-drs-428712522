@@ -1,0 +1,96 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "生命無限無疆（哈佛燕京圖書館 DRS 428712522，1838 年刊本）轉錄 / Sheng ming wu xian wu jiang: Transcription",
+  "message": "If you use this dataset, cite this version and the source copy.",
+  "version": "0.2.1",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "url": "https://doi.org/10.5281/zenodo.24782850",
+  "repository-code": "https://github.com/poplolioi11/sheng-ming-wu-xian-wu-jiang-1838-drs-428712522",
+  "abstract": "Format derivative of the fixed 0.2.0 Harvard-Yenching transcription. Adds a reading view and reversible indexes for 14 source frames and 111 unchanged units. Original JSON, TXT, TEI and review evidence are retained.",
+  "keywords": [
+    "宗教史",
+    "History of Religion",
+    "漢語基督教文獻",
+    "Chinese Christian Literature",
+    "近世漢語小說",
+    "Early Modern Chinese Fiction",
+    "Chinese Christian tracts",
+    "華文基督教小冊",
+    "Missionary printing",
+    "傳教出版",
+    "Chinese-language publishing in Singapore",
+    "新加坡華文出版",
+    "生命無限無疆",
+    "Sheng ming wu xian wu jiang",
+    "郭實獵",
+    "Karl Friedrich August Gützlaff",
+    "十九世紀華文基督教印刷",
+    "Nineteenth-century Chinese Christian printing",
+    "傳教印刷",
+    "新嘉坡刊本",
+    "Singapore imprint",
+    "堅夏書院",
+    "Jianxia Shuyuan",
+    "道光十八年(1838)",
+    "Daoguang 18 (1838)",
+    "早期漢語基督教敘事",
+    "Early Chinese-language Christian narrative",
+    "短篇敘事",
+    "Short narrative",
+    "廣州府",
+    "Guangzhou Prefecture",
+    "李令",
+    "Li Ling (character)",
+    "劉岱",
+    "Liu Dai (character)",
+    "貧富對照",
+    "Contrast of wealth and poverty",
+    "永生",
+    "Eternal life",
+    "信服耶穌",
+    "Faith in Jesus",
+    "古籍轉錄",
+    "Transcription of premodern Chinese texts",
+    "宗教與文學",
+    "Religion and literature"
+  ],
+  "references": [
+    {
+      "type": "book",
+      "title": "生命無限無疆",
+      "publisher": {
+        "name": "新嘉坡堅夏書院"
+      },
+      "authors": [
+        {
+          "given-names": "Karl Friedrich August",
+          "family-names": "Gützlaff"
+        }
+      ],
+      "year": 1838,
+      "url": "https://id.lib.harvard.edu/alma/990081407930203941/catalog",
+      "notes": "Harvard-Yenching Library DRS 428712522, RAREB TA 1979.1 35.3."
+    },
+    {
+      "type": "dataset",
+      "title": "生命無限無疆(1838,DRS 428712522) / Sheng ming wu xian wu jiang: Transcription Dataset",
+      "version": "0.2.0",
+      "authors": [
+        {
+          "family-names": "Chu",
+          "given-names": "Chen-Yu",
+          "orcid": "https://orcid.org/0009-0003-9738-6914"
+        }
+      ],
+      "doi": "10.5281/zenodo.24447041"
+    }
+  ],
+  "doi": "10.5281/zenodo.24782850"
+}
