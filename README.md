@@ -1,4 +1,4 @@
-# 生命無限無疆（1838，DRS 428712522） / Sheng ming wu xian wu jiang: Transcription Dataset
+# 生命無限無疆(哈佛燕京圖書館 DRS 428712522,1838 年刊本)轉錄 / Sheng ming wu xian wu jiang: Transcription
 
 館目著錄原書作者為郭實獵（Karl Friedrich August Gützlaff）。底本為道光十八年（1838）新嘉坡堅夏書院刊本，哈佛燕京圖書館藏，DRS 428712522，索書號 RAREB TA 1979.1 35.3。 [館目](https://id.lib.harvard.edu/alma/990081407930203941/catalog) · [固定掃描](https://commons.wikimedia.org/w/index.php?title=File:Harvard_drs_428712522_%E7%94%9F%E5%91%BD%E7%84%A1%E9%99%90%E7%84%A1%E7%96%86.pdf&oldid=1293876618) · [館藏 IIIF](https://iiif.lib.harvard.edu/manifests/view/drs:428712522)
 
@@ -32,3 +32,13 @@ Claude produced separate image-based readings and reviewed 274 comparison observ
 曲宸宇（Chu, Chen-Yu）。2026。生命無限無疆（1838，DRS 428712522） / Sheng ming wu xian wu jiang: Transcription Dataset。v0.2.0。資料集。 [固定發行](https://github.com/poplolioi11/sheng-ming-wu-xian-wu-jiang-1838-drs-428712522/releases/tag/v0.2.0) · [ORCID](https://orcid.org/0009-0003-9738-6914) · [版本 DOI](https://doi.org/10.5281/zenodo.24447041) · [系列 DOI](https://doi.org/10.5281/zenodo.24447040)
 
 `PACKAGE-SHA256SUMS.txt` 對應固定 v0.2.0 發行包。此頁與引用檔在 GitHub `main` 補列經公開讀回核對的 Zenodo DOI。
+
+<!-- ancient-archive-citation:start -->
+
+## 版本與封存
+
+固定版 v0.2.0 收錄 14 幅的 AI 輔助轉錄及逐項校讀紀錄。
+
+檔案完整性請依 [v0.2.0 固定發行包](https://github.com/poplolioi11/sheng-ming-wu-xian-wu-jiang-1838-drs-428712522/releases/tag/v0.2.0) 內附的校驗清單核對。
+
+<!-- ancient-archive-citation:end -->
